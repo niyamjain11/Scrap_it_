@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.2.0] - 2026-12-28
+
+### Added
+- **Frontend Unit Test Suites**:
+  - Zero-dependency tests for formatters, constants, and `safeStorage` (`tests/utils.test.js`).
+  - Seed data integrity and schema validation tests (`tests/data.test.js`).
+  - Input validation helper tests (`tests/validators.test.js`).
+  - Environmental impact and vehicle-sizing helper tests (`tests/environmental.test.js`).
+- **Shared Utility Helpers**:
+  - Input validation and sanitization helpers (`src/utils/validators.js`).
+  - Environmental impact and vehicle-sizing helpers matching `VehicleRecommendationBadge` thresholds (`src/utils/environmental.js`).
+- **CI Test Gate**: Added `npm test` execution to `.github/workflows/ci.yml` ahead of the production build step.
+
+---
+
 ## [1.1.0] - 2026-09-21
 
 ### Added
